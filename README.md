@@ -1,11 +1,5 @@
 # json-schema-to-typescript-browser
 
-> Browser usage demo for json-schema-to-typescript
+This demo of [json-schema-to-typescript](https://github.com/bcherny/json-schema-to-typescript) is now its [playground](https://borischerny.com/json-schema-to-typescript/), with [its source](https://github.com/bcherny/json-schema-to-typescript/tree/master/playground) next to the library's.
 
-## Usage
-
-```sh
-npm install
-npm start
-# open http://localhost:8080 in a web browser
-```
+The page here only leads there, so that old links keep working.

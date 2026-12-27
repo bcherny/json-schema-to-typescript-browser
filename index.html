@@ -1,98 +1,15 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>Online JSONSchema to TypeScript Converter</title>
-    <link rel="stylesheet" href="./index.css" />
-    <link rel="stylesheet" href="https://kit-free.fontawesome.com/releases/v5.7.0/css/free.min.css" media="all" />
-    <script src="https://unpkg.com/prettier@3/standalone.js"></script>
-    <script src="https://unpkg.com/prettier@3/plugins/typescript.js"></script>
-    <script src="https://unpkg.com/prettier@3/plugins/estree.js"></script>
+    <title>JSON Schema to TypeScript</title>
+    <link rel="canonical" href="https://borischerny.com/json-schema-to-typescript/" />
     <script>
-      window.__dirname = '';
-
-      // standalone requires parsers be explicitly loaded
-      window.prettierWithOptions = {
-        format(str, options) {
-          return prettier.format(
-            str,
-            Object.assign({}, options, {
-              plugins: Object.assign({}, prettierPlugins, options.plugins)
-            })
-          );
-        }
-      };
+      // Old links have their schema after the `#`, which the new page understands
+      location.replace('../json-schema-to-typescript/' + location.search + location.hash);
     </script>
-    <script src="./dist/bundle.js"></script>
   </head>
   <body>
-    <div id="app">
-      <div id="leftInput">
-        <h2>Input (JSON Schema)</h2>
-        <div class="buttons">
-          <span class="button" id="errorIcon" title="There was an error compiling your schema" style="display: none">
-            <i class="fa fa-lg fa-exclamation"></i>
-          </span>
-          <button class="button" id="formatButton" title="Format">
-            <i class="fa fa-lg fa-broom"></i>
-          </button>
-          <div class="dropdown">
-            <button class="button" id="configButton" title="Options">
-              <i class="fa fa-lg fa-cog"></i>
-            </button>
-            <div class="dropdown-content">
-              <input id="declareExternallyReferenced" type="checkbox" name="gender" value="true" checked />
-              <label for="declareExternallyReferenced">declareExternallyReferenced</label>
-              <br />
-              <input id="enableConstEnums" type="checkbox" name="gender" value="true" checked />
-              <label for="enableConstEnums">enableConstEnums</label>
-              <br />
-              <input id="unreachableDefinitions" type="checkbox" name="gender" value="false" />
-              <label for="unreachableDefinitions">unreachableDefinitions</label>
-              <br />
-              <input id="strictIndexSignatures" type="checkbox" name="strictIndexSignatures" value="false" />
-              <label for="strictIndexSignatures">strictIndexSignatures</label>
-              <br />
-            </div>
-          </div>
-        </div>
-        <textarea>
-{
-  "title": "Example Schema",
-  "type": "object",
-  "properties": {
-    "firstName": {
-      "type": "string"
-    },
-    "lastName": {
-      "type": "string"
-    },
-    "age": {
-      "description": "Age in years",
-      "type": "integer",
-      "minimum": 0
-    },
-    "hairColor": {
-      "enum": [
-        "black",
-        "brown",
-        "blue"
-      ],
-      "type": "string"
-    }
-  },
-  "additionalProperties": false,
-  "required": [
-    "firstName",
-    "lastName"
-  ]
-}</textarea
-        >
-      </div>
-      <div id="rightOutput">
-        <h2>Output (TypeScript)</h2>
-        <textarea readonly></textarea>
-      </div>
-    </div>
+    <p>The playground has moved to <a href="../json-schema-to-typescript/">borischerny.com/json-schema-to-typescript</a>.</p>
   </body>
 </html>
